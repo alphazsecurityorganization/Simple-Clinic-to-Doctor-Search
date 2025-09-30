@@ -1,0 +1,11 @@
+C:\Users\Adnan Khan\Desktop\C#\gui\Aditta DevX\Aditta DevX\bin\Debug\Aditta DevX.exe.config
+C:\Users\Adnan Khan\Desktop\C#\gui\Aditta DevX\Aditta DevX\bin\Debug\Aditta DevX.exe
+C:\Users\Adnan Khan\Desktop\C#\gui\Aditta DevX\Aditta DevX\bin\Debug\Aditta DevX.pdb
+C:\Users\Adnan Khan\Desktop\C#\gui\Aditta DevX\Aditta DevX\obj\Debug\Aditta DevX.csproj.AssemblyReference.cache
+C:\Users\Adnan Khan\Desktop\C#\gui\Aditta DevX\Aditta DevX\obj\Debug\Aditta_DevX.Form1.resources
+C:\Users\Adnan Khan\Desktop\C#\gui\Aditta DevX\Aditta DevX\obj\Debug\Aditta_DevX.Properties.Resources.resources
+C:\Users\Adnan Khan\Desktop\C#\gui\Aditta DevX\Aditta DevX\obj\Debug\Aditta DevX.csproj.GenerateResource.cache
+C:\Users\Adnan Khan\Desktop\C#\gui\Aditta DevX\Aditta DevX\obj\Debug\Aditta DevX.csproj.CoreCompileInputs.cache
+C:\Users\Adnan Khan\Desktop\C#\gui\Aditta DevX\Aditta DevX\obj\Debug\Aditta DevX.exe
+C:\Users\Adnan Khan\Desktop\C#\gui\Aditta DevX\Aditta DevX\obj\Debug\Aditta DevX.pdb
+C:\Users\Adnan Khan\Desktop\C#\gui\Aditta DevX\Aditta DevX\obj\Debug\Aditta DevX.exe.config
